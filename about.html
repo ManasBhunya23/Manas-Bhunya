@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="About Manas Bhunya: a personal declaration, technical profile, and video resume."
+    />
+    <title>About | Manas Bhunya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" data-loader>
+      <p aria-label="Hi, Welcome">
+        <span>A</span><span>b</span><span>o</span><span>u</span><span>t</span>
+      </p>
+    </div>
+
+    <canvas class="signal-canvas" data-signal aria-hidden="true"></canvas>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="wordmark" href="index.html" aria-label="Manas home">M.</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <aside class="meter" aria-label="Build status">
+        <span>Learning</span>
+        <strong data-speed>11.0</strong>
+        <span>Building</span>
+        <i>.?.:</i>
+      </aside>
+
+      <section class="page-hero declaration-hero" aria-labelledby="about-title">
+        <p class="kicker">About</p>
+        <h1 id="about-title">I AM BUILDING RANGE.</h1>
+        <p class="statement">
+          I do not want to be the kind of engineer who only knows syntax, or the kind of builder who only knows ambition.
+          I want the range to see a messy problem, reduce it to structure, build the first working version, and keep
+          improving until the system becomes useful.
+        </p>
+      </section>
+
+      <section class="declaration-section" aria-label="Personal declaration">
+        <article class="declaration-line">
+          <h2>I think in systems.</h2>
+          <p>
+            Markets, products, machine learning pipelines, interfaces, habits, and decisions all have hidden mechanics.
+            My instinct is to map those mechanics, test them, and then turn the useful parts into something concrete.
+          </p>
+        </article>
+
+        <article class="declaration-line">
+          <h2>I am early, not vague.</h2>
+          <p>
+            I know there is still distance to cover. That is exactly why I care about execution. I learn fastest when I
+            have to make the code work, explain the tradeoff, face the bug, and ship the next version anyway.
+          </p>
+        </article>
+
+        <article class="declaration-line">
+          <h2>I want difficult rooms.</h2>
+          <p>
+            Rooms where people ask sharper questions. Rooms where half-built thinking gets challenged. Rooms where the
+            standard is not looking busy, but becoming undeniably better.
+          </p>
+        </article>
+      </section>
+
+      <section id="video" class="video-section is-visible" aria-labelledby="video-title">
+        <div class="video-copy">
+          <p class="section-label">Video Resume</p>
+          <h2 id="video-title">The version that speaks.</h2>
+          <p>
+            A direct introduction to how I think, what I have built, and the kind of technical rooms I am trying to earn my
+            way into.
+          </p>
+        </div>
+        <div class="video-frame has-video" aria-label="Video resume" data-video-frame>
+          <video controls muted playsinline preload="metadata" poster="assets/video-poster.jpg" data-video-resume>
+            <source src="assets/video-resume.web.mp4" type="video/mp4" />
+            Your browser does not support embedded video.
+          </video>
+          <div class="video-overlay" aria-hidden="true">
+            <span>Hover to explore</span>
+            <strong>Video Resume</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials-section" aria-labelledby="testimonials-title">
+        <p class="section-label">Testimonials</p>
+        <h2 id="testimonials-title">These are real, not paid.</h2>
+        <p class="testimonial-intro">
+          A small space for people who have worked, studied, built, argued, debugged, or thought alongside me to say what
+          they actually saw.
+        </p>
+        <form class="testimonial-form" data-testimonial-form>
+          <div class="testimonial-form-grid">
+            <label>
+              Name
+              <input name="name" type="text" autocomplete="name" placeholder="Friend name" required />
+            </label>
+            <label>
+              Relation
+              <input name="role" type="text" placeholder="Classmate / collaborator" required />
+            </label>
+            <label>
+              Profile photo
+              <input name="image" type="file" accept="image/png,image/jpeg,image/webp" />
+            </label>
+          </div>
+          <label>
+            Testimonial
+            <textarea
+              name="quote"
+              rows="4"
+              maxlength="360"
+              placeholder="Write what you actually saw while working, studying, or building with Manas."
+              required
+            ></textarea>
+          </label>
+          <button type="submit">Add testimonial</button>
+        </form>
+        <div class="testimonials-grid" data-testimonials-grid>
+          <p class="testimonial-empty">No testimonials added yet.</p>
+        </div>
+      </section>
+
+      <section class="about-section about-page-section is-visible" aria-labelledby="profile-title">
+        <p class="section-label">Profile</p>
+        <h2 id="profile-title">Curious, technical, direct.</h2>
+        <p>
+          B.Tech Computer Science, GGSIPU Delhi. Experience across React, Django, REST APIs, Python scripting, computer
+          vision, and applied ML. Strongest mode: taking vague technical terrain and turning it into a working pipeline,
+          then tightening it until the behavior is clear.
+        </p>
+        <div class="about-list" aria-label="Highlights">
+          <span>GGSIPU Delhi &middot; CGPA 8.55</span>
+          <span>Python Developer Intern &middot; QSpiders</span>
+          <span>AI Intern &middot; Infosys Springboard</span>
+          <span>ACML 2024 research presentation</span>
+        </div>
+        <div class="hero-actions left-actions" aria-label="Contact links">
+          <a href="assets/Manas_Bhunya_Resume_2026.pdf" target="_blank" rel="noreferrer">Resume</a>
+          <a href="mailto:manasbhunya2391@gmail.com">Email</a>
+          <a href="tel:+918595304337">Call</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Manas Bhunya &middot; Delhi, India</p>
+      <p>Observe. Build. Refine.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

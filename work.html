@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Selected software engineering, machine learning, and data projects by Manas Bhunya."
+    />
+    <title>Work | Manas Bhunya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" data-loader>
+      <p aria-label="Hi, Welcome">
+        <span>W</span><span>o</span><span>r</span><span>k</span>
+      </p>
+    </div>
+
+    <canvas class="signal-canvas" data-signal aria-hidden="true"></canvas>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="wordmark" href="index.html" aria-label="Manas home">M.</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="work.html" aria-current="page">Work</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <aside class="meter" aria-label="Build status">
+        <span>Learning</span>
+        <strong data-speed>11.0</strong>
+        <span>Building</span>
+        <i>.?.:</i>
+      </aside>
+
+      <section class="page-hero" aria-labelledby="work-title">
+        <p class="kicker">Selected Work</p>
+        <h1 id="work-title">PROOF OF WORK</h1>
+        <p class="statement">
+          Projects where the common thread is practical execution: data pipelines, model behavior, APIs, interfaces, and
+          systems that can be explained by what they actually do.
+        </p>
+      </section>
+
+      <section class="work-section work-page-section is-visible" aria-label="Projects">
+        <div class="work-grid detailed-grid">
+          <a class="project" href="https://geopulse2.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <span>01</span>
+            <strong>GeoPulse</strong>
+            <p>
+              India demographic intelligence platform covering 36 states, three regression approaches, a 39-year projection
+              horizon, D3 choropleths, time-series views, and a methodology page.
+            </p>
+            <small>Python / D3.js / Scikit-learn / SciPy / Pandas / JavaScript</small>
+          </a>
+
+          <a
+            class="project"
+            href="https://github.com/ManasBhunya23/Real-Time-Face-Attendance-System-using-Deep-Learning"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>02</span>
+            <strong>AI Face Attendance</strong>
+            <p>
+              Attendance automation using MTCNN and InceptionResnetV1, with a Django REST backend, SQLite storage, and an
+              OpenCV pipeline for practical latency reduction.
+            </p>
+            <small>PyTorch / MTCNN / Django / SQLite / OpenCV</small>
+          </a>
+
+          <a
+            class="project"
+            href="https://github.com/ManasBhunya23/Prognosis_manas"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>03</span>
+            <strong>Prognosis Healthcare</strong>
+            <p>
+              Disease risk prediction system using Random Forest and XGBoost models across patient-record features. Awarded
+              second prize at Codeathon 2024.
+            </p>
+            <small>Scikit-learn / XGBoost / Pandas / Django / MySQL</small>
+          </a>
+
+          <a
+            class="project"
+            href="https://portfolio-gray-theta-34.vercel.app/algosage_project_summary.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>04</span>
+            <strong>AlgoSage</strong>
+            <p>
+              Python-based algorithmic trading system exploring stock behavior classification, strategy routing, and
+              VIX-adaptive position sizing across Nifty 50 coverage.
+            </p>
+            <small>Python / Pandas / Classification / Strategy Logic</small>
+          </a>
+        </div>
+      </section>
+
+      <section class="experience-section" aria-labelledby="experience-title">
+        <p class="section-label">Experience</p>
+        <h2 id="experience-title">Internships & Signals</h2>
+        <div class="timeline">
+          <article>
+            <span>Feb 2025 - Jun 2025</span>
+            <strong>Python Developer Intern &middot; QSpiders</strong>
+            <p>Built modular Python applications, data ingestion and cleaning workflows, and REST API integrations.</p>
+          </article>
+          <article>
+            <span>Oct 2024 - Jan 2025</span>
+            <strong>AI Intern &middot; Infosys Springboard</strong>
+            <p>Worked on a computer vision fraud detection system using Python, YOLOv11, OCR, and Streamlit.</p>
+          </article>
+          <article>
+            <span>2024</span>
+            <strong>Research & Recognition</strong>
+            <p>Presented ML research at ACML 2024 and co-authored "Python for Data Science".</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Manas Bhunya &middot; Delhi, India</p>
+      <p><a href="about.html">Read the declaration</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
